@@ -1,9 +1,10 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:312e81,100:6d28d9&height=220&section=header&text=Siddharth%20Ganesan&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Siddharth Ganesan, Full Stack Developer and AI Engineer" />
 
 <a href="https://github.com/Siddharth354">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=Full+Stack+Developer+%7C+AI+Engineer;LLM+Systems+%7C+RAG+%7C+Multi-Agent+Workflows;Production+Web+Applications+with+MERN+and+FastAPI" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=Full+Stack+Developer+%7C+AI+Engineer;LLM+Systems+%7C+RAG+%7C+Multi-Agent+Workflows;Production+Web+Applications+with+MERN+and+FastAPI" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -15,7 +16,7 @@
 
 <br/><br/>
 
-<a href="https://siddharthganesan.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-siddharthganesan.netlify.app-7c3aed?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://siddharthganesan-aiengineer.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-siddharthganesan--aiengineer.netlify.app-7c3aed?style=for-the-badge" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/siddharth180/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4f46e5?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:siddharthganesan66@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-6d28d9?style=for-the-badge" alt="Email" /></a>
 <a href="https://github.com/Siddharth354"><img src="https://img.shields.io/badge/GitHub-Siddharth354-312e81?style=for-the-badge" alt="GitHub" /></a>
@@ -200,9 +201,6 @@ Cybersecurity fundamentals and secure API development.
 
 </div>
 
-
----
-
 ---
 
 ## Contribution Snake
@@ -242,7 +240,7 @@ open_to:
 <a href="mailto:siddharthganesan66@gmail.com"><img src="https://img.shields.io/badge/Gmail-siddharthganesan66%40gmail.com-6d28d9?style=for-the-badge" alt="Gmail" /></a>
 <a href="https://www.linkedin.com/in/siddharth180/"><img src="https://img.shields.io/badge/LinkedIn-siddharth180-4f46e5?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://github.com/Siddharth354"><img src="https://img.shields.io/badge/GitHub-Siddharth354-312e81?style=for-the-badge" alt="GitHub" /></a>
-<a href="https://siddharthganesan.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-siddharthganesan.netlify.app-7c3aed?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://siddharthganesan-aiengineer.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-siddharthganesan--aiengineer.netlify.app-7c3aed?style=for-the-badge" alt="Portfolio" /></a>
 
 </div>
 
